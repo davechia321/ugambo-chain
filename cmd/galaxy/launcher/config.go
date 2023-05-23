@@ -91,8 +91,8 @@ var (
 	}
 
 	AllowedGalaxyGenesisHashes = map[uint64]hash.Hash{
-		galaxy.MainNetworkID: hash.HexToHash("0xf4355af24f1a203c3b1ce44f7a2ce8ad6ced21841a75218126cd202e6c442412"), // real 0xa97be35f423207258c18624416d67950933456c9a549585b9517c2d81c42a0ce
-		galaxy.TestNetworkID: hash.HexToHash("0xa654d6c01afe7d70b4b91f2777fba947f1b75c30297c3949a5f44d9b100b43ed"), // real 0x0774ccb0a820e486c3f435b805240f0ab8ceb79bf19af9617b548a28ce6ff9d2
+		galaxy.MainNetworkID: hash.HexToHash("0xef12f2ea188b91cff67949c9f4309842a6b4b4f3cbe316a591952aaac86941c9"), // real 0xa97be35f423207258c18624416d67950933456c9a549585b9517c2d81c42a0ce
+		galaxy.TestNetworkID: hash.HexToHash("0x1c5645fb0beffb073f5fd078cb6eafe8feb6ae699ead25445766a07ffe48ea2e"), // real 0x0774ccb0a820e486c3f435b805240f0ab8ceb79bf19af9617b548a28ce6ff9d2
 	}
 )
 

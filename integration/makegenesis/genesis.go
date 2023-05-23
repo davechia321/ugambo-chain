@@ -59,27 +59,27 @@ func MakeGenesisStore() *genesisstore.Store {
 	var validatorAccounts = []ValidatorAccount{
 		// for mainnet
 		{
-			address:   "0x35460fedd4ed303c98b8b49dd883a7998a8cd2f1",
-			validator: "04bc674c6f59cab3a40bb0edde06a4c8091a9418fe901f19e79808818de2a4affb9674dabff6461260442026b998654af7c1eec7cdbadb42a2cc9e7985d12ded73",
+			address:   "0x45e1eca17946499f09e1f522f38709b560dd7a66",
+			validator: "04bca897fe21ad532ba56c7bb18df4b0d4b496bc7834ce0259e6cef117515a7081c0f941c487584670e4aad7b2b923e1856792b84f69f5fb360cb25ffc3e3d693c",
 		},
 		{
-			address:   "0x359189c7309ee0d0c9af199b0403f1f71b694732",
-			validator: "04853c43e375a31dd680cb3c2f83fbb581b3e9fed9435d098e37a9d4030a079cd6d7a861e28c7d6efecc79e6801d483470741bfd0fb5a4d1feef1ef4ac2917998d",
+			address:   "0x4508b3166a4912aa8e470878ff26bf674cddbe58",
+			validator: "04f14c23915c10e805415f0fe15dc445ca26d5e73bdef5b0e3dce9af0257df152beb17599d6d3939c532bbb821455ebcb43d6b2ed52967dd0966fd42857d35dfc4",
 		},
 		{
-			address:   "0x35a617e3d9c1c3c085f1723beba4ca8c85912b51",
-			validator: "0495427757af24ff93100663197bb6d37633b94a39fd5d51b01b08366c5d9c0c83d083ecd2f25622e40ca0825baf8e75e8d4a59e5fa703108d169dd0626aa66176",
+			address:   "0x450c12114d0fc605628a456117882c43e553c877",
+			validator: "0406c1783eb440eccaecaf9e62cb1d92beb605c7e5160437e0b703d0f4465b374b4f93549514257c7a557322918ee6369b3011eaba4258f3759d89176cd6756826",
 		},
 	}
 
 	var initialAccounts = []string{
-		"0x35ce436687c28c5628481581154ac04acdba8dec",
+		"0x45a87f7471ff2ed14abab7fc282b002ae8a4d0dc",
 	}
 	num := len(validatorAccounts)
 
-	_total := int(1e9)
+	_total := int(1e11)
 	_validator := 0
-	_staker := int(1e6)
+	_staker := int(1e7)
 	_initial := (_total - (_validator+_staker)*num) / len(initialAccounts)
 
 	totalSupply := futils.ToGlxy(uint64(_total))
@@ -198,26 +198,23 @@ func MakeTestnetGenesisStore() *genesisstore.Store {
 	genStore := genesisstore.NewMemStore()
 	genStore.SetRules(galaxy.TestNetRules())
 	var validatorAccounts = []ValidatorAccount{
-
+		// for mainnet
 		{
-			address:   "0xB16C96e999E223C194e3Dde1D545b3d7432Ae990",
-			validator: "045fef2cf62624de0235e014a0e98b0f0983412394d491445583479bb2f28a14e8210f8a8b5c6e438ab8202f3daef81078120cd2c2346f557c8e4c3151bdaf44d7",
+			address:   "0x45e1eca17946499f09e1f522f38709b560dd7a66",
+			validator: "04bca897fe21ad532ba56c7bb18df4b0d4b496bc7834ce0259e6cef117515a7081c0f941c487584670e4aad7b2b923e1856792b84f69f5fb360cb25ffc3e3d693c",
 		},
 		{
-			address:   "0x1b5FDcB4f2045baa47622D95625a8c5032D9cF09",
-			validator: "04e6f3c7e116e0ff15ce91571ec2af4bd10cdbccef8d71ec04f8cb12c9d8a07ff571960889363acd97cf582f5d51677f61a00f8975c5f6a48072366877351ee69e",
+			address:   "0x4508b3166a4912aa8e470878ff26bf674cddbe58",
+			validator: "04f14c23915c10e805415f0fe15dc445ca26d5e73bdef5b0e3dce9af0257df152beb17599d6d3939c532bbb821455ebcb43d6b2ed52967dd0966fd42857d35dfc4",
 		},
 		{
-			address:   "0x7147B98A74e8CcC72F266600AD127Da389ec0E98",
-			validator: "04e299ca1c2dec031fe4bc46004ee6ecafe5cedf7e392c95bf64a2de63757773f36fb2a632494c69b21b2cd86dc331c6298a4a7d1019b89aa680368366c8af8d8f",
-		},
-		{
-			address:   "0x95f82957c87A4c2827759C13335f691acEb0b229",
-			validator: "042520b24f3cb51c56cb5283e335c5cf1aa49bc61b8beb8c2919565c4f86928057563c183f1744704e585e4b74f15ac7e3e8ef4b1fcc2828a81fdb4a6cf603330b",
+			address:   "0x450c12114d0fc605628a456117882c43e553c877",
+			validator: "0406c1783eb440eccaecaf9e62cb1d92beb605c7e5160437e0b703d0f4465b374b4f93549514257c7a557322918ee6369b3011eaba4258f3759d89176cd6756826",
 		},
 	}
+
 	var initialAccounts = []string{
-		"0xFad6ed03f8aA1C8841C49C7ae34107d46F5f010a",
+		"0x45a87f7471ff2ed14abab7fc282b002ae8a4d0dc",
 	}
 
 	num := len(validatorAccounts)
