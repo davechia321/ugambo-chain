@@ -219,9 +219,9 @@ func MakeTestnetGenesisStore() *genesisstore.Store {
 
 	num := len(validatorAccounts)
 
-	_total := int(1e6)
+	_total := int(1e11)
 	_validator := 0
-	_staker := int(1 * 1e4)
+	_staker := int(1 * 1e7)
 	_initial := (_total - (_validator+_staker)*num) / len(initialAccounts)
 
 	totalSupply := futils.ToGlxy(uint64(_total))
